@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Purge Session",
+    "description": "Adds “Delete permanently” to the session row menu: removes the session log, its projection cache and its manifest entry instead of only archiving it."
+  }
+}
